@@ -1,0 +1,32 @@
+{
+  "name": "sorting-hat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pavithran-P12/Sorting-hat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pavithran-P12/Sorting-hat/issues"
+  },
+  "homepage": "https://github.com/Pavithran-P12/Sorting-hat#readme",
+  "dependencies": {
+    "motion": "^12.35.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "use-sound": "^5.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "vite": "^7.3.1"
+  }
+}

@@ -1,0 +1,139 @@
+.result {
+  width: 100%;
+  max-width: var(--max-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+/* Crest circle */
+.result-crest {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid var(--gold);
+}
+
+.result-crest-emoji {
+  font-size: 4rem;
+  line-height: 1;
+}
+
+/* House name */
+.result-house-name {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px currentColor;
+}
+
+/* Motto */
+.result-motto {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 500px;
+}
+
+/* Description */
+.result-description {
+  font-size: 1rem;
+  color: var(--text-primary);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+/* Details grid */
+.result-details {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.detail-card {
+  background: var(--bg-card);
+  border: 1px solid rgba(212, 168, 67, 0.12);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: left;
+}
+
+.detail-card h3 {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+}
+
+.trait-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.trait-tag {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid;
+  border-radius: 20px;
+  color: var(--text-primary);
+}
+
+.info-list,
+.members-list {
+  list-style: none;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.info-list strong {
+  color: var(--text-secondary);
+}
+
+/* Footer (share + stats) */
+.result-footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+/* Restart button */
+.result-restart {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .result-crest {
+    width: 110px;
+    height: 110px;
+  }
+
+  .result-crest-emoji {
+    font-size: 3rem;
+  }
+
+  .result-house-name {
+    font-size: 2rem;
+  }
+
+  .result-details {
+    grid-template-columns: 1fr;
+  }
+}

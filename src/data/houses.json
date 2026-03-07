@@ -1,0 +1,78 @@
+{
+  "gryffindor": {
+    "name": "Gryffindor",
+    "motto": "Where dwell the brave at heart, their daring, nerve, and chivalry set Gryffindors apart.",
+    "colors": ["#740001", "#D3A625"],
+    "traits": ["Bravery", "Courage", "Determination", "Chivalry", "Nerve"],
+    "founder": "Godric Gryffindor",
+    "element": "Fire",
+    "animal": "Lion",
+    "ghost": "Nearly Headless Nick",
+    "commonRoom": "Gryffindor Tower",
+    "famousMembers": [
+      "Harry Potter",
+      "Hermione Granger",
+      "Albus Dumbledore",
+      "Minerva McGonagall",
+      "Neville Longbottom"
+    ],
+    "description": "Gryffindor values courage, bravery, and determination. Founded by Godric Gryffindor, this house has produced some of the most heroic witches and wizards in history. If you have a fierce heart and the nerve to stand up for what's right, you belong here."
+  },
+  "slytherin": {
+    "name": "Slytherin",
+    "motto": "Those cunning folk use any means to achieve their ends.",
+    "colors": ["#1A472A", "#AAAAAA"],
+    "traits": ["Ambition", "Cunning", "Resourcefulness", "Leadership", "Self-Preservation"],
+    "founder": "Salazar Slytherin",
+    "element": "Water",
+    "animal": "Serpent",
+    "ghost": "The Bloody Baron",
+    "commonRoom": "Slytherin Dungeon",
+    "famousMembers": [
+      "Severus Snape",
+      "Merlin",
+      "Horace Slughorn",
+      "Draco Malfoy",
+      "Regulus Black"
+    ],
+    "description": "Slytherin values ambition, cunning, and resourcefulness. Founded by Salazar Slytherin, members of this house are driven to succeed and will use their wits to achieve greatness. If you know what you want and aren't afraid to go after it, Slytherin is your home."
+  },
+  "ravenclaw": {
+    "name": "Ravenclaw",
+    "motto": "Wit beyond measure is man's greatest treasure.",
+    "colors": ["#0E1A40", "#946B2D"],
+    "traits": ["Wisdom", "Creativity", "Intelligence", "Wit", "Individuality"],
+    "founder": "Rowena Ravenclaw",
+    "element": "Air",
+    "animal": "Eagle",
+    "ghost": "The Grey Lady",
+    "commonRoom": "Ravenclaw Tower",
+    "famousMembers": [
+      "Luna Lovegood",
+      "Cho Chang",
+      "Filius Flitwick",
+      "Garrick Ollivander",
+      "Gilderoy Lockhart"
+    ],
+    "description": "Ravenclaw values wisdom, creativity, and wit. Founded by Rowena Ravenclaw, this house welcomes those with a sharp mind and a love of learning. If you treasure knowledge and march to the beat of your own drum, the eagle's nest awaits you."
+  },
+  "hufflepuff": {
+    "name": "Hufflepuff",
+    "motto": "Those patient Hufflepuffs are true and unafraid of toil.",
+    "colors": ["#FFD800", "#000000"],
+    "traits": ["Loyalty", "Patience", "Hard Work", "Fair Play", "Kindness"],
+    "founder": "Helga Hufflepuff",
+    "element": "Earth",
+    "animal": "Badger",
+    "ghost": "The Fat Friar",
+    "commonRoom": "Hufflepuff Basement",
+    "famousMembers": [
+      "Newt Scamander",
+      "Cedric Diggory",
+      "Nymphadora Tonks",
+      "Pomona Sprout",
+      "Teddy Lupin"
+    ],
+    "description": "Hufflepuff values loyalty, patience, and hard work. Founded by Helga Hufflepuff, this house is home to the most dedicated and fair-minded witches and wizards. If you believe in doing what's right and standing by those you love, Hufflepuff will welcome you with open arms."
+  }
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "question": "You find a mysterious, ancient book in the library. What do you do?",
+    "answers": [
+      {
+        "text": "Open it immediately — adventure awaits!",
+        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 1, "hufflepuff": 0 }
+      },
+      {
+        "text": "Study the runes on the cover before carefully opening it.",
+        "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 1 }
+      },
+      {
+        "text": "Check if it might be valuable or give you an advantage.",
+        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 1 }
+      },
+      {
+        "text": "Show it to your friends so you can explore it together.",
+        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 3 }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Which path calls to you in the Forbidden Forest?",
+    "answers": [
+      {
+        "text": "The one that glows faintly with an eerie light.",
+        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 1, "hufflepuff": 0 }
+      },
+      {
+        "text": "The overgrown trail with strange magical plants.",
+        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 2 }
+      },
+      {
+        "text": "The hidden shortcut that no one else seems to notice.",
+        "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+      },
+      {
+        "text": "The wide, safe path — you'll make sure no one gets left behind.",
+        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 3 }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "A troll blocks the corridor. How do you handle it?",
+    "answers": [
+      {
+        "text": "Charge in and distract it so others can escape!",
+        "scores": { "gryffindor": 3, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 2 }
+      },
+      {
+        "text": "Recall everything you know about trolls and find a weakness.",
+        "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 1 }
+      },
+      {
+        "text": "Use the chaos to slip past while it's distracted.",
+        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+      },
+      {
+        "text": "Rally your group and work together to handle it safely.",
+        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 3 }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What would you see in the Mirror of Erised?",
+    "answers": [
+      {
+        "text": "Yourself as a legendary hero, celebrated for your bravery.",
+        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
+      },
+      {
+        "text": "Yourself surrounded by every book and secret ever written.",
+        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 1 }
+      },
+      {
+        "text": "Yourself as the most powerful and respected wizard in the world.",
+        "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+      },
+      {
+        "text": "Yourself surrounded by loved ones, everyone happy and at peace.",
+        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 3 }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Which magical subject excites you most?",
+    "answers": [
+      {
+        "text": "Defence Against the Dark Arts — facing danger head on!",
+        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
+      },
+      {
+        "text": "Ancient Runes or Arithmancy — unravelling magical mysteries.",
+        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 1 }
+      },
+      {
+        "text": "Potions — powerful brews that give you the upper hand.",
+        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 2, "hufflepuff": 0 }
+      },
+      {
+        "text": "Herbology — nurturing magical plants that help others.",
+        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 3 }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "You catch a classmate cheating during an exam. What do you do?",
+    "answers": [
+      {
+        "text": "Confront them directly — cheating isn't right.",
+        "scores": { "gryffindor": 3, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 1 }
+      },
+      {
+        "text": "Report it later to the professor with the evidence.",
+        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 1 }
+      },
+      {
+        "text": "Mind your own business — it might be useful to know their secret.",
+        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 0, "hufflepuff": 0 }
+      },
+      {
+        "text": "Talk to them privately and offer to help them study instead.",
+        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 3 }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "If you could possess one of the Deathly Hallows, which would you choose?",
+    "answers": [
+      {
+        "text": "The Cloak of Invisibility — perfect for daring escapes.",
+        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
+      },
+      {
+        "text": "The Resurrection Stone — to learn from those who came before.",
+        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 2, "hufflepuff": 3 }
+      },
+      {
+        "text": "The Elder Wand — ultimate power in your hands.",
+        "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+      },
+      {
+        "text": "The Cloak — to quietly observe and study the world unseen.",
+        "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 0 }
+      }
+    ]
+  }
+]

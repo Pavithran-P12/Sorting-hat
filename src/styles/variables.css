@@ -1,0 +1,42 @@
+:root {
+  /* Backgrounds */
+  --bg-primary: #0a0a1a;
+  --bg-secondary: #12122a;
+  --bg-card: rgba(20, 20, 50, 0.85);
+  --bg-overlay: rgba(0, 0, 0, 0.6);
+
+  /* Text */
+  --text-primary: #e8e0d0;
+  --text-secondary: #b8a88a;
+  --text-muted: #7a6f5f;
+
+  /* Accent */
+  --gold: #d4a843;
+  --gold-bright: #f5d76e;
+  --gold-dim: #8a6d2b;
+
+  /* House colors */
+  --gryffindor-primary: #740001;
+  --gryffindor-secondary: #D3A625;
+  --slytherin-primary: #1A472A;
+  --slytherin-secondary: #AAAAAA;
+  --ravenclaw-primary: #0E1A40;
+  --ravenclaw-secondary: #946B2D;
+  --hufflepuff-primary: #FFD800;
+  --hufflepuff-secondary: #000000;
+
+  /* Fonts */
+  --font-display: 'Cinzel Decorative', serif;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Lora', serif;
+
+  /* Sizing */
+  --max-width: 800px;
+  --radius: 12px;
+  --radius-sm: 8px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.4s ease;
+  --transition-slow: 0.8s ease;
+}
