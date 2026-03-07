@@ -12,7 +12,12 @@ export default function Stats({ houseKey }) {
   const stats = getStats()
   const total = getTotalSorts()
 
-  if (total === 0) return null
+  if (total === 0) return (
+    <div className="stats">
+      <h3 className="stats-title">Sorting Statistics</h3>
+      <p className="stats-empty">You're the first to be sorted on this device!</p>
+    </div>
+  )
 
   const houses = Object.entries(HOUSE_META)
 

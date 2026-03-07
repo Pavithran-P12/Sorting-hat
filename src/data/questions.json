@@ -140,7 +140,7 @@
         "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
       },
       {
-        "text": "The Resurrection Stone — to learn from those who came before.",
+        "text": "The Resurrection Stone — to reunite with those you've lost and loved.",
         "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 2, "hufflepuff": 3 }
       },
       {
@@ -148,7 +148,7 @@
         "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
       },
       {
-        "text": "The Cloak — to quietly observe and study the world unseen.",
+        "text": "None — I'd rather unravel the mystery of how they were created.",
         "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 0 }
       }
     ]

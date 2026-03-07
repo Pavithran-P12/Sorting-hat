@@ -1,7 +1,13 @@
 import { motion } from 'motion/react'
+import { playClick } from '../utils/sounds'
 import './Welcome.css'
 
 export default function Welcome({ onStart }) {
+  const handleStart = () => {
+    playClick()
+    onStart()
+  }
+
   return (
     <motion.div
       className="welcome"
@@ -46,7 +52,7 @@ export default function Welcome({ onStart }) {
 
       <motion.button
         className="btn btn-primary welcome-btn"
-        onClick={onStart}
+        onClick={handleStart}
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
       >

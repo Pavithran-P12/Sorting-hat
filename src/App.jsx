@@ -4,6 +4,7 @@ import Welcome from './components/Welcome'
 import Quiz from './components/Quiz/Quiz'
 import SortingCeremony from './components/SortingHat/SortingCeremony'
 import HouseResult from './components/Result/HouseResult'
+import Footer from './components/Footer'
 
 export default function App() {
   const {
@@ -51,6 +52,7 @@ export default function App() {
           />
         )}
       </AnimatePresence>
+      <Footer />
     </div>
   )
 }

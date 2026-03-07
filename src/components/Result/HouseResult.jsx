@@ -71,13 +71,13 @@ export default function HouseResult({ house, houseKey, onRestart }) {
       </motion.p>
 
       {/* House details grid */}
-      <motion.div
-        className="result-details"
-        initial={{ opacity: 0, y: 15 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 0.7 }}
-      >
-        <div className="detail-card">
+      <div className="result-details">
+        <motion.div
+          className="detail-card"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.7 }}
+        >
           <h3>Traits</h3>
           <div className="trait-tags">
             {house.traits.map(trait => (
@@ -86,9 +86,14 @@ export default function HouseResult({ house, houseKey, onRestart }) {
               </span>
             ))}
           </div>
-        </div>
+        </motion.div>
 
-        <div className="detail-card">
+        <motion.div
+          className="detail-card"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.85 }}
+        >
           <h3>House Info</h3>
           <ul className="info-list">
             <li><strong>Founder:</strong> {house.founder}</li>
@@ -97,17 +102,22 @@ export default function HouseResult({ house, houseKey, onRestart }) {
             <li><strong>Ghost:</strong> {house.ghost}</li>
             <li><strong>Common Room:</strong> {house.commonRoom}</li>
           </ul>
-        </div>
+        </motion.div>
 
-        <div className="detail-card">
+        <motion.div
+          className="detail-card"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.0 }}
+        >
           <h3>Famous Members</h3>
           <ul className="members-list">
             {house.famousMembers.map(member => (
               <li key={member}>{member}</li>
             ))}
           </ul>
-        </div>
-      </motion.div>
+        </motion.div>
+      </div>
 
       {/* Share & Stats */}
       <motion.div

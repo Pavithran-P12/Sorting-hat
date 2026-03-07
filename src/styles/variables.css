@@ -14,6 +14,8 @@
   --gold: #d4a843;
   --gold-bright: #f5d76e;
   --gold-dim: #8a6d2b;
+  --accent: #c07830;
+  --card-border: rgba(212, 168, 67, 0.1);
 
   /* House colors */
   --gryffindor-primary: #740001;

@@ -1,5 +1,6 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { motion } from 'motion/react'
+import { playDeliberation, playRevealFanfare } from '../../utils/sounds'
 import './SortingCeremony.css'
 
 const HOUSE_COLORS = {
@@ -21,8 +22,12 @@ const deliberationPhrases = [
 export default function SortingCeremony({ house, houseKey, onComplete }) {
   const [phase, setPhase] = useState('deliberating') // deliberating | revealing | revealed
   const [phraseIndex, setPhraseIndex] = useState(0)
+  const stopHumRef = useRef(null)
 
   useEffect(() => {
+    // Start deliberation hum
+    stopHumRef.current = playDeliberation()
+
     // Cycle through phrases
     const phraseTimer = setInterval(() => {
       setPhraseIndex(prev => {
@@ -36,6 +41,8 @@ export default function SortingCeremony({ house, houseKey, onComplete }) {
 
     // After deliberation, reveal the house
     const revealTimer = setTimeout(() => {
+      if (stopHumRef.current) stopHumRef.current()
+      playRevealFanfare()
       setPhase('revealing')
     }, deliberationPhrases.length * 1200 + 500)
 
@@ -48,6 +55,7 @@ export default function SortingCeremony({ house, houseKey, onComplete }) {
       clearInterval(phraseTimer)
       clearTimeout(revealTimer)
       clearTimeout(doneTimer)
+      if (stopHumRef.current) stopHumRef.current()
     }
   }, [])
 
@@ -93,18 +101,20 @@ export default function SortingCeremony({ house, houseKey, onComplete }) {
       </div>
 
       {/* Deliberation phrases */}
-      {phase === 'deliberating' && (
-        <motion.p
-          key={phraseIndex}
-          className="ceremony-phrase"
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.3 }}
-        >
-          "{deliberationPhrases[phraseIndex]}"
-        </motion.p>
-      )}
+      <div aria-live="polite" aria-atomic="true">
+        {phase === 'deliberating' && (
+          <motion.p
+            key={phraseIndex}
+            className="ceremony-phrase"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.3 }}
+          >
+            "{deliberationPhrases[phraseIndex]}"
+          </motion.p>
+        )}
+      </div>
 
       {/* House reveal */}
       {(phase === 'revealing' || phase === 'revealed') && (

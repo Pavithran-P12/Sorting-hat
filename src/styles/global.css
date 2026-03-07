@@ -82,6 +82,17 @@ body::after {
   min-height: 100vh;
 }
 
+/* Focus styles for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
 /* Common button */
 .btn {
   font-family: var(--font-heading);
@@ -137,5 +148,14 @@ body::after {
 @media (min-width: 481px) and (max-width: 768px) {
   .app-container {
     padding: 1.5rem 1rem;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

@@ -43,6 +43,24 @@
   cursor: pointer;
   transition: all var(--transition-fast);
   line-height: 1.4;
+  position: relative;
+  overflow: hidden;
+}
+
+.answer-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(212, 168, 67, 0.06), transparent);
+  transform: translateX(-100%) skewX(-15deg);
+  pointer-events: none;
+}
+
+.answer-btn:hover::before {
+  animation: cardShimmer 0.8s ease forwards;
 }
 
 .answer-btn:hover {

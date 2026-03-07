@@ -63,10 +63,28 @@
 
 .detail-card {
   background: var(--bg-card);
-  border: 1px solid rgba(212, 168, 67, 0.12);
+  border: 1px solid var(--card-border);
   border-radius: var(--radius);
   padding: 1.25rem;
   text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.detail-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(212, 168, 67, 0.06), transparent);
+  transform: translateX(-100%) skewX(-15deg);
+  pointer-events: none;
+}
+
+.detail-card:hover::before {
+  animation: cardShimmer 0.8s ease forwards;
 }
 
 .detail-card h3 {
@@ -90,6 +108,12 @@
   border: 1px solid;
   border-radius: 20px;
   color: var(--text-primary);
+  background: rgba(212, 168, 67, 0.08);
+  transition: background var(--transition-fast);
+}
+
+.trait-tag:hover {
+  background: rgba(212, 168, 67, 0.18);
 }
 
 .info-list,

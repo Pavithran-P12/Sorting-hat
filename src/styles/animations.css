@@ -67,6 +67,12 @@
   100% { background-position: 200% center; }
 }
 
+/* Card shimmer sweep */
+@keyframes cardShimmer {
+  0% { transform: translateX(-100%) skewX(-15deg); }
+  100% { transform: translateX(200%) skewX(-15deg); }
+}
+
 /* Particle float */
 @keyframes particleFloat {
   0% {

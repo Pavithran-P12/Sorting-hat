@@ -1,6 +1,12 @@
 import { motion } from 'motion/react'
+import { playClick } from '../../utils/sounds'
 
 export default function QuestionCard({ question, onAnswer }) {
+  const handleAnswer = (answer) => {
+    playClick()
+    onAnswer(answer)
+  }
+
   return (
     <motion.div
       className="question-card"
@@ -16,7 +22,7 @@ export default function QuestionCard({ question, onAnswer }) {
           <motion.button
             key={index}
             className="answer-btn"
-            onClick={() => onAnswer(answer)}
+            onClick={() => handleAnswer(answer)}
             whileHover={{ scale: 1.02, x: 5 }}
             whileTap={{ scale: 0.98 }}
             initial={{ opacity: 0, y: 15 }}
