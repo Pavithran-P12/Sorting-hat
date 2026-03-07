@@ -11,18 +11,18 @@
 
 /* Crest circle */
 .result-crest {
-  width: 140px;
-  height: 140px;
+  width: 150px;
+  height: 150px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 3px solid var(--gold);
+  border: 2px solid;
+  background: rgba(255, 255, 255, 0.03);
 }
 
-.result-crest-emoji {
-  font-size: 4rem;
-  line-height: 1;
+.result-crest svg {
+  filter: drop-shadow(0 0 8px currentColor);
 }
 
 /* House name */
@@ -69,6 +69,7 @@
   text-align: left;
   position: relative;
   overflow: hidden;
+  border-top: 2px solid var(--house-primary, var(--gold));
 }
 
 .detail-card::before {
@@ -109,11 +110,12 @@
   border-radius: 20px;
   color: var(--text-primary);
   background: rgba(212, 168, 67, 0.08);
-  transition: background var(--transition-fast);
+  transition: all var(--transition-fast);
 }
 
 .trait-tag:hover {
   background: rgba(212, 168, 67, 0.18);
+  transform: translateY(-1px);
 }
 
 .info-list,
@@ -122,6 +124,17 @@
   font-size: 0.9rem;
   line-height: 1.8;
   color: var(--text-primary);
+}
+
+.info-list li,
+.members-list li {
+  padding: 0.15rem 0;
+}
+
+.members-list li::before {
+  content: '\2726 ';
+  color: var(--gold-dim);
+  margin-right: 0.3rem;
 }
 
 .info-list strong {
@@ -145,12 +158,13 @@
 
 @media (max-width: 480px) {
   .result-crest {
-    width: 110px;
-    height: 110px;
+    width: 120px;
+    height: 120px;
   }
 
-  .result-crest-emoji {
-    font-size: 3rem;
+  .result-crest svg {
+    width: 56px;
+    height: 56px;
   }
 
   .result-house-name {

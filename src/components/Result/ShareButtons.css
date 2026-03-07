@@ -29,7 +29,9 @@
   cursor: pointer;
   transition: all var(--transition-fast);
   text-decoration: none;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
 }
 
 .share-btn:hover {

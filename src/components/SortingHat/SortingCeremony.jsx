@@ -6,7 +6,7 @@ import './SortingCeremony.css'
 const HOUSE_COLORS = {
   gryffindor: '#740001',
   slytherin: '#1A472A',
-  ravenclaw: '#0E1A40',
+  ravenclaw: '#2A4B8D',
   hufflepuff: '#FFD800',
 }
 
@@ -71,32 +71,25 @@ export default function SortingCeremony({ house, houseKey, onComplete }) {
     >
       {/* Animated sorting hat */}
       <div className={`ceremony-hat ${phase === 'deliberating' ? 'wobbling' : ''}`}>
-        <svg viewBox="0 0 200 180" className="ceremony-hat-svg" aria-label="Sorting Hat thinking">
-          <defs>
-            <linearGradient id="hatGradC" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#5c3d2e" />
-              <stop offset="50%" stopColor="#3e2723" />
-              <stop offset="100%" stopColor="#2a1a12" />
-            </linearGradient>
-            <linearGradient id="bandGradC" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#8a6d2b" />
-              <stop offset="50%" stopColor="#d4a843" />
-              <stop offset="100%" stopColor="#8a6d2b" />
-            </linearGradient>
-          </defs>
-          <path d="M30 150 Q35 90 70 70 Q85 30 100 5 Q110 30 120 55 Q150 65 170 150 Z"
-            fill="url(#hatGradC)" stroke="#2a1a12" strokeWidth="2" />
+        <svg viewBox="0 0 200 180" className="ceremony-hat-svg" fill="none" aria-label="Sorting Hat thinking">
+          {/* Hat body outline */}
+          <path d="M30 150 Q35 90 70 70 Q85 30 100 5 Q110 30 120 55 Q150 65 170 150"
+            stroke="#d4a843" strokeWidth="2" strokeLinecap="round" />
+          {/* Brim */}
           <ellipse cx="100" cy="150" rx="90" ry="25"
-            fill="url(#hatGradC)" stroke="#2a1a12" strokeWidth="2" />
-          <path d="M30 145 Q100 125 170 145" fill="none" stroke="url(#bandGradC)" strokeWidth="5" />
-          {/* "Mouth" — animated opening */}
-          <path
-            className="hat-mouth"
-            d="M65 130 Q100 140 135 130"
-            fill="none"
-            stroke="#1a0f08"
-            strokeWidth="2"
-          />
+            stroke="#d4a843" strokeWidth="2" />
+          {/* Band */}
+          <path d="M30 145 Q100 125 170 145" stroke="#f5d76e" strokeWidth="3" />
+          {/* Buckle */}
+          <rect x="90" y="130" width="20" height="14" rx="3"
+            stroke="#f5d76e" strokeWidth="1.5" />
+          <line x1="100" y1="132" x2="100" y2="142" stroke="#f5d76e" strokeWidth="1.5" />
+          {/* Face wrinkles */}
+          <path d="M70 110 Q80 104 90 110" stroke="#8a6d2b" strokeWidth="1.5" opacity="0.7" />
+          <path d="M110 108 Q120 102 130 108" stroke="#8a6d2b" strokeWidth="1.5" opacity="0.7" />
+          {/* Mouth — animated */}
+          <path className="hat-mouth" d="M65 130 Q100 140 135 130"
+            stroke="#8a6d2b" strokeWidth="2" />
         </svg>
       </div>
 

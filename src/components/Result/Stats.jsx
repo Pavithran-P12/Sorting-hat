@@ -4,7 +4,7 @@ import './Stats.css'
 const HOUSE_META = {
   gryffindor: { name: 'Gryffindor', color: '#740001' },
   slytherin: { name: 'Slytherin', color: '#1A472A' },
-  ravenclaw: { name: 'Ravenclaw', color: '#0E1A40' },
+  ravenclaw: { name: 'Ravenclaw', color: '#2A4B8D' },
   hufflepuff: { name: 'Hufflepuff', color: '#FFD800' },
 }
 

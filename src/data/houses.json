@@ -40,7 +40,7 @@
   "ravenclaw": {
     "name": "Ravenclaw",
     "motto": "Wit beyond measure is man's greatest treasure.",
-    "colors": ["#0E1A40", "#946B2D"],
+    "colors": ["#2A4B8D", "#946B2D"],
     "traits": ["Wisdom", "Creativity", "Intelligence", "Wit", "Individuality"],
     "founder": "Rowena Ravenclaw",
     "element": "Air",
