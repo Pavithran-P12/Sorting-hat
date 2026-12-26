@@ -31,3 +31,15 @@ These apply to this repo and to any new JS/npm project scaffolded from it.
 5. After upgrading, run `npm install`, `npm audit` and `npm run build`, and
    check the site in the browser. Don't change features or design as part of
    an upgrade.
+
+## Scenes and animation
+
+- Each question names a `scene` in `src/data/questions.json`. Scene colours and
+  particles are in `src/components/Scene/scenes.js`, the art in `sceneArt.jsx`.
+- Keep the scene art original (gradients and simple shapes): no film stills,
+  logos, official crests or film fonts.
+- Keep the SVG art static. Animating shapes inside an SVG repaints the whole
+  picture every frame and is slow on phones. Move things with HTML layers that
+  only animate `transform` and `opacity` (particles, the light layer, the drift).
+- Avoid `backdrop-filter` over animated scenes, and `transition: all` on
+  elements Motion animates.
