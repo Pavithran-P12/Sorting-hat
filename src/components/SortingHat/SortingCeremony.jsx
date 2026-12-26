@@ -11,12 +11,12 @@ const HOUSE_COLORS = {
 }
 
 const deliberationPhrases = [
-  "Hmm, difficult. Very difficult…",
-  "Plenty of courage, I see…",
-  "Not a bad mind, either…",
-  "There's talent, oh yes…",
-  "And a thirst to prove yourself…",
-  "But where to put you?",
+  "Ah… now this is interesting…",
+  "I see a spark of daring in you…",
+  "A quick mind, too, and a hungry one…",
+  "Loyal, when it matters most…",
+  "Ambition, hidden but burning…",
+  "Yes… I know exactly where you belong.",
 ]
 
 export default function SortingCeremony({ house, houseKey, onComplete }) {

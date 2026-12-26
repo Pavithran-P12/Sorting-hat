@@ -1,5 +1,6 @@
 import { motion } from 'motion/react'
 import { playClick } from '../utils/sounds'
+import questions from '../data/questions.json'
 import './Welcome.css'
 
 export default function Welcome({ onStart }) {
@@ -59,7 +60,7 @@ export default function Welcome({ onStart }) {
       </motion.button>
 
       <p className="welcome-hint">
-        Answer 7 questions and let the hat decide your fate…
+        {questions.length} scenes, one from each film. Step through, and let the hat decide.
       </p>
     </motion.div>
   )

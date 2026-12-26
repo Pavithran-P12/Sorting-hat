@@ -1,9 +1,18 @@
 {
   "gryffindor": {
     "name": "Gryffindor",
-    "motto": "Where dwell the brave at heart, their daring, nerve, and chivalry set Gryffindors apart.",
-    "colors": ["#740001", "#D3A625"],
-    "traits": ["Bravery", "Courage", "Determination", "Chivalry", "Nerve"],
+    "motto": "Courage is not the absence of fear. It is the choice to walk toward it.",
+    "colors": [
+      "#740001",
+      "#D3A625"
+    ],
+    "traits": [
+      "Bravery",
+      "Courage",
+      "Determination",
+      "Chivalry",
+      "Nerve"
+    ],
     "founder": "Godric Gryffindor",
     "element": "Fire",
     "animal": "Lion",
@@ -20,9 +29,18 @@
   },
   "slytherin": {
     "name": "Slytherin",
-    "motto": "Those cunning folk use any means to achieve their ends.",
-    "colors": ["#1A472A", "#AAAAAA"],
-    "traits": ["Ambition", "Cunning", "Resourcefulness", "Leadership", "Self-Preservation"],
+    "motto": "Every great path begins with someone who wanted more.",
+    "colors": [
+      "#1A472A",
+      "#AAAAAA"
+    ],
+    "traits": [
+      "Ambition",
+      "Cunning",
+      "Resourcefulness",
+      "Leadership",
+      "Self-Preservation"
+    ],
     "founder": "Salazar Slytherin",
     "element": "Water",
     "animal": "Serpent",
@@ -39,9 +57,18 @@
   },
   "ravenclaw": {
     "name": "Ravenclaw",
-    "motto": "Wit beyond measure is man's greatest treasure.",
-    "colors": ["#2A4B8D", "#946B2D"],
-    "traits": ["Wisdom", "Creativity", "Intelligence", "Wit", "Individuality"],
+    "motto": "A question is a door. Wisdom is knowing which ones to open.",
+    "colors": [
+      "#2A4B8D",
+      "#946B2D"
+    ],
+    "traits": [
+      "Wisdom",
+      "Creativity",
+      "Intelligence",
+      "Wit",
+      "Individuality"
+    ],
     "founder": "Rowena Ravenclaw",
     "element": "Air",
     "animal": "Eagle",
@@ -58,9 +85,18 @@
   },
   "hufflepuff": {
     "name": "Hufflepuff",
-    "motto": "Those patient Hufflepuffs are true and unafraid of toil.",
-    "colors": ["#FFD800", "#000000"],
-    "traits": ["Loyalty", "Patience", "Hard Work", "Fair Play", "Kindness"],
+    "motto": "Loyal hands build what clever minds only imagine.",
+    "colors": [
+      "#FFD800",
+      "#000000"
+    ],
+    "traits": [
+      "Loyalty",
+      "Patience",
+      "Hard Work",
+      "Fair Play",
+      "Kindness"
+    ],
     "founder": "Helga Hufflepuff",
     "element": "Earth",
     "animal": "Badger",

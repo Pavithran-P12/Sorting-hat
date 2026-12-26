@@ -1,155 +1,369 @@
 [
   {
     "id": 1,
-    "question": "You find a mysterious, ancient book in the library. What do you do?",
+    "scene": "chessboard",
+    "chapter": "I",
+    "film": "The Philosopher's Stone",
+    "place": "The Giant Chessboard",
+    "question": "A giant enchanted chessboard stands between you and the hidden chamber. To win, one piece must be sacrificed. What do you do?",
     "answers": [
       {
-        "text": "Open it immediately — adventure awaits!",
-        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 1, "hufflepuff": 0 }
+        "text": "Take the sacrifice myself so my friends can go on.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Study the runes on the cover before carefully opening it.",
-        "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 1 }
+        "text": "Study the board and find the line where no one has to fall.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 0,
+          "ravenclaw": 3,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Check if it might be valuable or give you an advantage.",
-        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 1 }
+        "text": "Sacrifice whichever piece gets me to the chamber fastest.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Show it to your friends so you can explore it together.",
-        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 3 }
+        "text": "Talk it through with everyone so we all agree on the move.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 1,
+          "hufflepuff": 3
+        }
       }
     ]
   },
   {
     "id": 2,
-    "question": "Which path calls to you in the Forbidden Forest?",
+    "scene": "chamber",
+    "chapter": "II",
+    "film": "The Chamber of Secrets",
+    "place": "The Flooded Corridor",
+    "question": "Students are being turned to stone, and an old diary offers to tell you who is behind it. What do you do?",
     "answers": [
       {
-        "text": "The one that glows faintly with an eerie light.",
-        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 1, "hufflepuff": 0 }
+        "text": "Follow its trail into the dark myself, tonight.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 1,
+          "ravenclaw": 0,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "The overgrown trail with strange magical plants.",
-        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 2 }
+        "text": "Test the diary first. Who wrote it, and why does it answer?",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 1,
+          "ravenclaw": 3,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "The hidden shortcut that no one else seems to notice.",
-        "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+        "text": "Keep the diary secret. Knowledge like this is power.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "The wide, safe path — you'll make sure no one gets left behind.",
-        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 3 }
+        "text": "Hand it to a teacher and stay close to the frightened first-years.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 3
+        }
       }
     ]
   },
   {
     "id": 3,
-    "question": "A troll blocks the corridor. How do you handle it?",
+    "scene": "clocktower",
+    "chapter": "III",
+    "film": "The Prisoner of Azkaban",
+    "place": "The Clock Tower",
+    "question": "You're handed a way to turn back time by a few hours. How do you use it?",
     "answers": [
       {
-        "text": "Charge in and distract it so others can escape!",
-        "scores": { "gryffindor": 3, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 2 }
+        "text": "Go back and save someone who has been wrongly condemned.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Recall everything you know about trolls and find a weakness.",
-        "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 1 }
+        "text": "Attend every class at once. Imagine what I could learn.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 0,
+          "ravenclaw": 3,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Use the chaos to slip past while it's distracted.",
-        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+        "text": "Quietly fix a mistake that would have cost me dearly.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Rally your group and work together to handle it safely.",
-        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 3 }
+        "text": "Give my friend the extra hours they need more than I do.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 3
+        }
       }
     ]
   },
   {
     "id": 4,
-    "question": "What would you see in the Mirror of Erised?",
+    "scene": "goblet",
+    "chapter": "IV",
+    "film": "The Goblet of Fire",
+    "place": "The Blue Flame",
+    "question": "Your name shoots out of the blue flames for a deadly tournament you never entered. What is your first move?",
     "answers": [
       {
-        "text": "Yourself as a legendary hero, celebrated for your bravery.",
-        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
+        "text": "Face the first task head on. I won't back down.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 1,
+          "ravenclaw": 0,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Yourself surrounded by every book and secret ever written.",
-        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 1 }
+        "text": "Research every past tournament and every creature in it.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 0,
+          "ravenclaw": 3,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Yourself as the most powerful and respected wizard in the world.",
-        "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+        "text": "Find out who put my name in, and use it against them.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Yourself surrounded by loved ones, everyone happy and at peace.",
-        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 3 }
+        "text": "Share every clue I find with the other champions, too.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 3
+        }
       }
     ]
   },
   {
     "id": 5,
-    "question": "Which magical subject excites you most?",
+    "scene": "prophecy",
+    "chapter": "V",
+    "film": "The Order of the Phoenix",
+    "place": "The Hall of Glowing Orbs",
+    "question": "A strict new teacher bans real defence lessons, so your friends start training in secret. What is your role?",
     "answers": [
       {
-        "text": "Defence Against the Dark Arts — facing danger head on!",
-        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
+        "text": "Lead the lessons, whatever the punishment.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Ancient Runes or Arithmancy — unravelling magical mysteries.",
-        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 1 }
+        "text": "Plan the spells and keep the secret meeting place coded.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 1,
+          "ravenclaw": 3,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Potions — powerful brews that give you the upper hand.",
-        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 2, "hufflepuff": 0 }
+        "text": "Keep the teacher distracted, and learn who can be trusted.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Herbology — nurturing magical plants that help others.",
-        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 3 }
+        "text": "Make sure everyone who wants to learn is welcome.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 3
+        }
       }
     ]
   },
   {
     "id": 6,
-    "question": "You catch a classmate cheating during an exam. What do you do?",
+    "scene": "potions",
+    "chapter": "VI",
+    "film": "The Half-Blood Prince",
+    "place": "The Potions Dungeon",
+    "question": "You find an old potions book filled with a former owner's brilliant notes, and a few dangerous spells. What do you do?",
     "answers": [
       {
-        "text": "Confront them directly — cheating isn't right.",
-        "scores": { "gryffindor": 3, "slytherin": 0, "ravenclaw": 1, "hufflepuff": 1 }
+        "text": "Use it, but only to help people. I'll take the risk.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Report it later to the professor with the evidence.",
-        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 3, "hufflepuff": 1 }
+        "text": "Work out who the owner was before trusting a single line.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 0,
+          "ravenclaw": 3,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "Mind your own business — it might be useful to know their secret.",
-        "scores": { "gryffindor": 0, "slytherin": 3, "ravenclaw": 0, "hufflepuff": 0 }
+        "text": "Keep it to myself. Top marks, and no one needs to know why.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "Talk to them privately and offer to help them study instead.",
-        "scores": { "gryffindor": 1, "slytherin": 0, "ravenclaw": 0, "hufflepuff": 3 }
+        "text": "Hand it in. Some of those spells could really hurt someone.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 0,
+          "ravenclaw": 1,
+          "hufflepuff": 3
+        }
       }
     ]
   },
   {
     "id": 7,
-    "question": "If you could possess one of the Deathly Hallows, which would you choose?",
+    "scene": "forest",
+    "chapter": "VII",
+    "film": "The Deathly Hallows, Part 1",
+    "place": "The Snowbound Forest",
+    "question": "In the old tale, three brothers each receive a gift from Death. Which would you choose?",
     "answers": [
       {
-        "text": "The Cloak of Invisibility — perfect for daring escapes.",
-        "scores": { "gryffindor": 3, "slytherin": 1, "ravenclaw": 0, "hufflepuff": 1 }
+        "text": "The wand that wins every duel.",
+        "scores": {
+          "gryffindor": 2,
+          "slytherin": 3,
+          "ravenclaw": 0,
+          "hufflepuff": 0
+        }
       },
       {
-        "text": "The Resurrection Stone — to reunite with those you've lost and loved.",
-        "scores": { "gryffindor": 0, "slytherin": 0, "ravenclaw": 2, "hufflepuff": 3 }
+        "text": "The stone that brings back voices of the lost.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 2,
+          "hufflepuff": 2
+        }
       },
       {
-        "text": "The Elder Wand — ultimate power in your hands.",
-        "scores": { "gryffindor": 1, "slytherin": 3, "ravenclaw": 1, "hufflepuff": 0 }
+        "text": "The cloak that hides you from everything.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 3,
+          "hufflepuff": 1
+        }
       },
       {
-        "text": "None — I'd rather unravel the mystery of how they were created.",
-        "scores": { "gryffindor": 0, "slytherin": 1, "ravenclaw": 3, "hufflepuff": 0 }
+        "text": "None. I'd rather face life as it comes.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 1,
+          "hufflepuff": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "scene": "battle",
+    "chapter": "VIII",
+    "film": "The Deathly Hallows, Part 2",
+    "place": "The Castle at War",
+    "question": "A shimmering shield rises over the castle as the attack begins. Where do you stand?",
+    "answers": [
+      {
+        "text": "At the front, wand raised, holding the bridge.",
+        "scores": {
+          "gryffindor": 3,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 1
+        }
+      },
+      {
+        "text": "On the tower, spotting weak points in the shield.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 1,
+          "ravenclaw": 3,
+          "hufflepuff": 0
+        }
+      },
+      {
+        "text": "Wherever the battle turns. I'll choose my moment.",
+        "scores": {
+          "gryffindor": 0,
+          "slytherin": 3,
+          "ravenclaw": 1,
+          "hufflepuff": 0
+        }
+      },
+      {
+        "text": "Bringing the wounded to safety and staying with them.",
+        "scores": {
+          "gryffindor": 1,
+          "slytherin": 0,
+          "ravenclaw": 0,
+          "hufflepuff": 3
+        }
       }
     ]
   }

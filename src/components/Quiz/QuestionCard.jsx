@@ -16,29 +16,37 @@ export default function QuestionCard({ question, onAnswer }) {
   return (
     <motion.div
       className="question-card"
-      initial={{ opacity: 0, x: 60 }}
-      animate={{ opacity: 1, x: 0 }}
-      exit={{ opacity: 0, x: -60 }}
-      transition={{ duration: 0.4, ease: 'easeInOut' }}
+      initial={{ opacity: 0, scale: 0.94, y: 24 }}
+      animate={{ opacity: 1, scale: 1, y: 0 }}
+      exit={{ opacity: 0, scale: 1.06, y: -12 }}
+      transition={{ duration: 0.5, ease: 'easeInOut' }}
     >
-      <h2 className="question-text">{question.question}</h2>
+      <div className="scene-title">
+        <span className="scene-chapter">Chapter {question.chapter}</span>
+        <span className="scene-film">{question.film}</span>
+        <span className="scene-place">{question.place}</span>
+      </div>
 
-      <div className="answers">
-        {question.answers.map((answer, index) => (
-          <motion.button
-            key={index}
-            className="answer-btn"
-            onClick={() => handleAnswer(answer)}
-            whileHover={canHover ? { scale: 1.02, x: 5 } : undefined}
-            whileTap={{ scale: 0.98 }}
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 + index * 0.08 }}
-          >
-            <span className="answer-icon">✦</span>
-            <span className="answer-text">{answer.text}</span>
-          </motion.button>
-        ))}
+      <div className="question-panel">
+        <h2 className="question-text">{question.question}</h2>
+
+        <div className="answers">
+          {question.answers.map((answer, index) => (
+            <motion.button
+              key={index}
+              className="answer-btn"
+              onClick={() => handleAnswer(answer)}
+              whileHover={canHover ? { scale: 1.02, x: 5 } : undefined}
+              whileTap={{ scale: 0.98 }}
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.35 + index * 0.08 }}
+            >
+              <span className="answer-icon">✦</span>
+              <span className="answer-text">{answer.text}</span>
+            </motion.button>
+          ))}
+        </div>
       </div>
     </motion.div>
   )
