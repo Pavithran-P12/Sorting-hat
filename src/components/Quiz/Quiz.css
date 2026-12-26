@@ -1,166 +1,147 @@
 .quiz {
+  position: relative;
+  min-height: 100svh;
+}
+
+/* One chapter: the whole screen in the chapter's two inks */
+.chapter {
+  position: absolute;
+  inset: 0;
+  min-height: 100svh;
+  overflow-y: auto;
+  background: var(--c-paper);
+  color: var(--c-ink);
+  will-change: clip-path;
+}
+
+.chapter-bar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--s-4) var(--s-5);
+  border-bottom: 1px solid var(--c-rule);
+}
+
+.chapter-count { color: var(--c-mid); }
+
+.chapter-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
   width: 100%;
-  max-width: var(--max-width);
+  height: 2px;
+  background: var(--c-ink);
+  transform-origin: 0 50%;
+}
+
+.chapter-body {
   display: flex;
   flex-direction: column;
-  align-items: center;
 }
 
-.question-card {
+.plate {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-bottom: 1px solid var(--c-ink);
+}
+
+.plate-art {
+  display: block;
   width: 100%;
-  text-align: center;
+  height: 100%;
 }
 
-.scene-title {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.2rem;
-  margin-bottom: 1.25rem;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+.chapter-text {
+  padding: var(--s-5) var(--s-5) var(--s-7);
+  max-width: var(--measure);
 }
 
-.scene-chapter {
-  font-family: var(--font-heading);
-  font-size: 0.75rem;
-  letter-spacing: 0.35em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
-
-.scene-film {
+.film {
   font-family: var(--font-display);
-  font-size: clamp(1.3rem, 4.5vw, 2rem);
-  font-weight: 700;
-  color: var(--gold-bright);
-  line-height: 1.2;
+  font-weight: 600;
+  font-size: clamp(1.9rem, 7vw, 2.8rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
 }
 
-.scene-place {
-  font-family: var(--font-body);
-  font-style: italic;
-  font-size: 0.95rem;
-  color: var(--text-secondary);
-}
-
-/* Frosted glass panel so the scene shows through behind the question */
-.question-panel {
-  padding: 1.75rem 1.5rem;
-  border-radius: 18px;
-  background: linear-gradient(180deg, rgba(10, 10, 26, 0.66), rgba(10, 10, 26, 0.84));
-  border: 1px solid rgba(212, 168, 67, 0.22);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+.place {
+  margin-top: var(--s-2);
+  color: var(--c-mid);
 }
 
 .question-text {
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin-bottom: 1.5rem;
-  line-height: 1.4;
+  margin-top: var(--s-5);
+  font-size: 1.12rem;
+  line-height: 1.5;
 }
 
+/* Answers as a ruled list, not floating cards */
 .answers {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  width: 100%;
+  list-style: none;
+  margin-top: var(--s-5);
+  border-top: 1px solid var(--c-rule);
 }
+
+.answers li { border-bottom: 1px solid var(--c-rule); }
 
 .answer-btn {
   display: flex;
-  align-items: center;
-  gap: 1rem;
+  align-items: baseline;
+  gap: var(--s-4);
   width: 100%;
-  padding: 1.1rem 1.5rem;
-  background: rgba(20, 20, 50, 0.6);
-  border: 1px solid rgba(212, 168, 67, 0.18);
-  border-radius: var(--radius);
-  color: var(--text-primary);
-  font-family: var(--font-body);
+  min-height: 52px;
+  padding: var(--s-3) var(--s-2);
+  font: inherit;
   font-size: 1rem;
-  text-align: left;
-  cursor: pointer;
-  /* Only colours here: Motion animates opacity and transform, and a CSS
-     transition on those fights it and makes the buttons flicker. */
-  transition: border-color var(--transition-fast),
-    background-color var(--transition-fast),
-    box-shadow var(--transition-fast);
   line-height: 1.4;
-  position: relative;
-  overflow: hidden;
+  text-align: left;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: background-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
 }
 
-.answer-btn::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 50%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(212, 168, 67, 0.06), transparent);
-  transform: translateX(-100%) skewX(-15deg);
-  pointer-events: none;
+.answer-letter {
+  flex: 0 0 1.2rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--c-mid);
 }
 
-/* Hover styles only on devices with a real pointer. On touch screens the
-   tapped spot stays "hovered", so the next question's answer under the
-   finger looked already selected. */
+.answer-btn:active { background: color-mix(in srgb, var(--c-ink) 10%, transparent); }
+
+.answer-btn.is-chosen {
+  background: var(--c-ink);
+  color: var(--c-paper);
+}
+
+.answer-btn.is-chosen .answer-letter { color: var(--c-paper); }
+
+.answer-btn:disabled { cursor: default; }
+
 @media (hover: hover) and (pointer: fine) {
-  .answer-btn:hover::before {
-    animation: cardShimmer 0.8s ease forwards;
-  }
-
-  .answer-btn:hover {
-    border-color: var(--gold);
-    background: rgba(212, 168, 67, 0.08);
-    box-shadow: 0 0 15px rgba(212, 168, 67, 0.1);
-  }
+  .answer-btn:not(:disabled):hover { background: color-mix(in srgb, var(--c-ink) 8%, transparent); }
 }
 
-.answer-icon {
-  color: var(--gold);
-  font-size: 0.8rem;
-  flex-shrink: 0;
-}
-
-.answer-text {
-  flex: 1;
-}
-
-/* Phones: progress at the top, the scene in view in the middle, and the
-   question panel low on the screen within thumb reach */
-@media (max-width: 600px) {
-  .quiz {
-    min-height: calc(100svh - 3rem);
-    justify-content: space-between;
+/* Wider screens: the picture on the left, the text beside it */
+@media (min-width: 900px) {
+  .chapter-body {
+    flex-direction: row;
+    min-height: calc(100svh - 57px);
   }
 
-  .scene-title {
-    margin-bottom: 0.75rem;
+  .plate {
+    flex: 0 0 56%;
+    aspect-ratio: auto;
+    border-bottom: 0;
+    border-right: 1px solid var(--c-ink);
   }
 
-  .scene-chapter {
-    font-size: 0.65rem;
-  }
-
-  .question-panel {
-    padding: 1.1rem 0.9rem;
-  }
-
-  .question-text {
-    font-size: 1.02rem;
-    margin-bottom: 1rem;
-  }
-
-  .answers {
-    gap: 0.55rem;
-  }
-
-  .answer-btn {
-    padding: 0.7rem 0.95rem;
-    font-size: 0.9rem;
-    min-height: 48px;
+  .chapter-text {
+    align-self: center;
+    padding: var(--s-7) var(--s-7);
   }
 }

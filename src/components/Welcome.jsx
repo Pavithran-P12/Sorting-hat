@@ -1,8 +1,16 @@
 import { motion } from 'motion/react'
 import { playClick } from '../utils/sounds'
 import questions from '../data/questions.json'
+import Footer from './Footer'
 import './Welcome.css'
 
+const rise = (delay) => ({
+  initial: { opacity: 0, y: 16 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.6, delay, ease: [0.2, 0.7, 0.2, 1] },
+})
+
+// The title card: a printed poster in black ink on cream paper
 export default function Welcome({ onStart }) {
   const handleStart = () => {
     playClick()
@@ -10,58 +18,44 @@ export default function Welcome({ onStart }) {
   }
 
   return (
-    <motion.div
-      className="welcome"
+    <motion.main
+      className="welcome grain"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0, y: -30 }}
-      transition={{ duration: 0.6 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0.3 }}
     >
-      <div className="welcome-hat">
-        <svg viewBox="0 0 200 180" className="hat-svg" fill="none" aria-label="Sorting Hat">
-          {/* Hat body outline */}
-          <path d="M30 150 Q35 90 70 70 Q85 30 100 5 Q110 30 120 55 Q150 65 170 150"
-            stroke="var(--gold)" strokeWidth="2" strokeLinecap="round" fill="none" />
-          {/* Brim */}
-          <ellipse cx="100" cy="150" rx="90" ry="25"
-            stroke="var(--gold)" strokeWidth="2" fill="none" />
-          {/* Band */}
-          <path d="M30 145 Q100 125 170 145" stroke="var(--gold-bright)" strokeWidth="3" fill="none" />
-          {/* Buckle */}
-          <rect x="90" y="130" width="20" height="14" rx="3"
-            stroke="var(--gold-bright)" strokeWidth="1.5" fill="none" />
-          <line x1="100" y1="132" x2="100" y2="142" stroke="var(--gold-bright)" strokeWidth="1.5" />
-          {/* Face wrinkles */}
-          <path d="M70 110 Q80 104 90 110" stroke="var(--gold-dim)" strokeWidth="1.5" fill="none" opacity="0.7" />
-          <path d="M110 108 Q120 102 130 108" stroke="var(--gold-dim)" strokeWidth="1.5" fill="none" opacity="0.7" />
-          {/* Fold lines */}
-          <path d="M55 85 Q70 78 85 85" stroke="var(--gold-dim)" strokeWidth="1" fill="none" opacity="0.4" />
-          <path d="M115 80 Q130 73 145 80" stroke="var(--gold-dim)" strokeWidth="1" fill="none" opacity="0.4" />
-          {/* Stars around hat */}
-          <circle cx="25" cy="40" r="1.5" fill="var(--gold)" opacity="0.6" />
-          <circle cx="175" cy="35" r="1" fill="var(--gold-bright)" opacity="0.5" />
-          <circle cx="160" cy="20" r="1.5" fill="var(--gold)" opacity="0.4" />
-          <circle cx="40" cy="25" r="1" fill="var(--gold-bright)" opacity="0.7" />
-        </svg>
+      <div className="welcome-inner">
+        <motion.p className="label welcome-kicker" {...rise(0.1)}>A sorting in {questions.length} chapters</motion.p>
+
+        <motion.h1 className="welcome-title" {...rise(0.2)}>
+          <span className="welcome-the">The</span>
+          Sorting<br />Hat
+        </motion.h1>
+
+        <motion.svg className="welcome-hat" viewBox="0 0 220 200" aria-hidden="true" {...rise(0.35)}>
+          <defs>
+            <pattern id="hat-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+              <rect width="8" height="2.2" fill="var(--ink)" />
+            </pattern>
+          </defs>
+          <path d="M34 160 Q44 104 80 86 Q92 46 104 8 Q114 36 124 56 Q128 62 124 70 Q160 80 178 160 Z" fill="url(#hat-hatch)" />
+          <path d="M34 160 Q44 104 80 86 Q92 46 104 8 Q114 36 124 56 Q128 62 124 70 Q160 80 178 160" fill="none" stroke="var(--ink)" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M84 118 q10 -8 20 0 M118 116 q10 -8 20 0" fill="none" stroke="var(--paper)" strokeWidth="5" strokeLinecap="round" />
+          <path d="M92 140 q18 10 36 0" fill="none" stroke="var(--paper)" strokeWidth="5" strokeLinecap="round" />
+          <ellipse cx="106" cy="162" rx="100" ry="22" fill="var(--ink)" />
+        </motion.svg>
+
+        <motion.p className="welcome-lede" {...rise(0.45)}>
+          Walk through a moment from each of the films. Choose what you would do. At the end, the hat decides where you belong.
+        </motion.p>
+
+        <motion.div className="welcome-actions" {...rise(0.55)}>
+          <button type="button" className="btn" onClick={handleStart}>Begin</button>
+          <span className="welcome-time">About two minutes</span>
+        </motion.div>
       </div>
-
-      <h1 className="welcome-title">The Sorting Hat</h1>
-      <p className="welcome-subtitle">
-        Discover which Hogwarts house you truly belong to
-      </p>
-
-      <motion.button
-        className="btn btn-primary welcome-btn"
-        onClick={handleStart}
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
-      >
-        Begin the Ceremony
-      </motion.button>
-
-      <p className="welcome-hint">
-        {questions.length} scenes, one from each film. Step through, and let the hat decide.
-      </p>
-    </motion.div>
+      <Footer />
+    </motion.main>
   )
 }

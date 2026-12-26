@@ -1,7 +1,7 @@
 {
   "gryffindor": {
     "name": "Gryffindor",
-    "motto": "Courage is not the absence of fear. It is the choice to walk toward it.",
+    "motto": "Go first. Be afraid later.",
     "colors": [
       "#740001",
       "#D3A625"
@@ -25,11 +25,11 @@
       "Minerva McGonagall",
       "Neville Longbottom"
     ],
-    "description": "Gryffindor values courage, bravery, and determination. Founded by Godric Gryffindor, this house has produced some of the most heroic witches and wizards in history. If you have a fierce heart and the nerve to stand up for what's right, you belong here."
+    "description": "You are the one who steps forward first. You would rather be scared and moving than safe and still, and you stand up for people before you stop to weigh the cost. Your house was founded by Godric Gryffindor, and it keeps a common room high in the castle's tower."
   },
   "slytherin": {
     "name": "Slytherin",
-    "motto": "Every great path begins with someone who wanted more.",
+    "motto": "Aim high, and see it through.",
     "colors": [
       "#1A472A",
       "#AAAAAA"
@@ -53,11 +53,11 @@
       "Draco Malfoy",
       "Regulus Black"
     ],
-    "description": "Slytherin values ambition, cunning, and resourcefulness. Founded by Salazar Slytherin, members of this house are driven to succeed and will use their wits to achieve greatness. If you know what you want and aren't afraid to go after it, Slytherin is your home."
+    "description": "You know what you want, and you plan the long road to it. You read a room quickly, you keep your options open, and you look after your own. Your house was founded by Salazar Slytherin, and it lives deep below the lake, behind a stone wall."
   },
   "ravenclaw": {
     "name": "Ravenclaw",
-    "motto": "A question is a door. Wisdom is knowing which ones to open.",
+    "motto": "Always ask the next question.",
     "colors": [
       "#2A4B8D",
       "#946B2D"
@@ -81,11 +81,11 @@
       "Garrick Ollivander",
       "Gilderoy Lockhart"
     ],
-    "description": "Ravenclaw values wisdom, creativity, and wit. Founded by Rowena Ravenclaw, this house welcomes those with a sharp mind and a love of learning. If you treasure knowledge and march to the beat of your own drum, the eagle's nest awaits you."
+    "description": "You would rather understand something than simply be told it. You collect ideas, ask the second question, and do not mind being the odd one out. Your house was founded by Rowena Ravenclaw, and its tower answers a riddle instead of a password."
   },
   "hufflepuff": {
     "name": "Hufflepuff",
-    "motto": "Loyal hands build what clever minds only imagine.",
+    "motto": "Show up, and keep showing up.",
     "colors": [
       "#FFD800",
       "#000000"
@@ -109,6 +109,6 @@
       "Pomona Sprout",
       "Teddy Lupin"
     ],
-    "description": "Hufflepuff values loyalty, patience, and hard work. Founded by Helga Hufflepuff, this house is home to the most dedicated and fair-minded witches and wizards. If you believe in doing what's right and standing by those you love, Hufflepuff will welcome you with open arms."
+    "description": "You are the friend people count on. You work hard without needing anyone to watch, you play fair, and you make room for everyone. Your house was founded by Helga Hufflepuff, and its common room sits warm and round beside the kitchens."
   }
 }
