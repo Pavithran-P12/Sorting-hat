@@ -32,14 +32,18 @@ These apply to this repo and to any new JS/npm project scaffolded from it.
    check the site in the browser. Don't change features or design as part of
    an upgrade.
 
-## Scenes and animation
+## Design rules
 
-- Each question names a `scene` in `src/data/questions.json`. Scene colours and
-  particles are in `src/components/Scene/scenes.js`, the art in `sceneArt.jsx`.
-- Keep the scene art original (gradients and simple shapes): no film stills,
-  logos, official crests or film fonts.
-- Keep the SVG art static. Animating shapes inside an SVG repaints the whole
-  picture every frame and is slow on phones. Move things with HTML layers that
-  only animate `transform` and `opacity` (particles, the light layer, the drift).
-- Avoid `backdrop-filter` over animated scenes, and `transition: all` on
-  elements Motion animates.
+- Art direction: each chapter is a two-ink print, like a screen-printed film
+  poster. One paper and one ink colour per chapter (`PALETTES` in
+  `src/components/Quiz/plates.jsx`), plus a mid tone mixed from the two. House
+  colours appear only at the reveal (`HOUSE_LOOK` in `HouseResult.jsx`).
+- Type: Cormorant Garamond for display, Source Serif 4 for reading. Labels are
+  small capitals (`.label`). No other fonts.
+- No glow, light rays, floating particles, glass panels or gradient fills. If
+  something moves, it should mean something: the iris between chapters, the
+  chosen answer filling with ink, the seal being pressed.
+- Keep the art original (flat shapes): no film stills, logos, official crests
+  or film fonts.
+- Keep the SVG art static, and animate only `transform`, `opacity` and the
+  iris `clip-path`. Avoid `transition: all` on elements Motion animates.
