@@ -1,6 +1,12 @@
 import { motion } from 'motion/react'
 import { playClick } from '../../utils/sounds'
 
+// Touch screens keep the tapped spot "hovered", which made the next
+// question's answer look preselected, so hover effects are for mouse only.
+const canHover =
+  typeof window !== 'undefined' &&
+  window.matchMedia('(hover: hover) and (pointer: fine)').matches
+
 export default function QuestionCard({ question, onAnswer }) {
   const handleAnswer = (answer) => {
     playClick()
@@ -23,7 +29,7 @@ export default function QuestionCard({ question, onAnswer }) {
             key={index}
             className="answer-btn"
             onClick={() => handleAnswer(answer)}
-            whileHover={{ scale: 1.02, x: 5 }}
+            whileHover={canHover ? { scale: 1.02, x: 5 } : undefined}
             whileTap={{ scale: 0.98 }}
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
