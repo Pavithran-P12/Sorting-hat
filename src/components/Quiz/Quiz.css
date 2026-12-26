@@ -41,7 +41,11 @@
   font-size: 1rem;
   text-align: left;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  /* Only colours here: Motion animates opacity and transform, and a CSS
+     transition on those fights it and makes the buttons flicker. */
+  transition: border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    box-shadow var(--transition-fast);
   line-height: 1.4;
   position: relative;
   overflow: hidden;
@@ -59,14 +63,19 @@
   pointer-events: none;
 }
 
-.answer-btn:hover::before {
-  animation: cardShimmer 0.8s ease forwards;
-}
+/* Hover styles only on devices with a real pointer. On touch screens the
+   tapped spot stays "hovered", so the next question's answer under the
+   finger looked already selected. */
+@media (hover: hover) and (pointer: fine) {
+  .answer-btn:hover::before {
+    animation: cardShimmer 0.8s ease forwards;
+  }
 
-.answer-btn:hover {
-  border-color: var(--gold);
-  background: rgba(212, 168, 67, 0.08);
-  box-shadow: 0 0 15px rgba(212, 168, 67, 0.1);
+  .answer-btn:hover {
+    border-color: var(--gold);
+    background: rgba(212, 168, 67, 0.08);
+    box-shadow: 0 0 15px rgba(212, 168, 67, 0.1);
+  }
 }
 
 .answer-icon {
