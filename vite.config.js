@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Sorting-hat/',
+  // Relative, so the site works on github.io and on its own domain.
+  base: './',
 })
