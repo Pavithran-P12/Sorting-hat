@@ -51,6 +51,10 @@ These apply to this repo and to any new JS/npm project scaffolded from it.
 - The opening film (`arrival.js`) shows Emberwick, an original school. Keep its
   buildings, hall and student original. Shot times are in `SHOTS`, captions in
   `Arrival.jsx`.
+- The finale (`sorting.js`, `hat.js`) sets Emberwick's own hat on the student:
+  eight-sided, no face, with a tip that turns and eight windows in the band.
+  Keep it original. Without WebGL or with reduced motion, the drawn hat in
+  `SortingCeremony.jsx` is used.
 - The wand layer never takes clicks. Answers stay real buttons, so touch,
   keyboard and screen readers work, and the quiz still runs without WebGL.
   With reduced motion the film is skipped.

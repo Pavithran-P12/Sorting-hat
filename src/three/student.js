@@ -56,6 +56,17 @@ export function createStudent(press) {
   hair.scale.set(1, 1, 0.95)
   part(new SphereGeometry(0.065, 12, 10), dark, head, 0, 0.17, 0.08)
 
+  // Two printed marks for eyes, and brows above them
+  const eyes = [-1, 1].map((side) => {
+    const eye = new Mesh(new SphereGeometry(0.014, 10, 8), dark)
+    eye.position.set(side * 0.045, -0.02, -0.116)
+    const brow = new Mesh(new BoxGeometry(0.04, 0.007, 0.01), dark)
+    brow.position.set(side * 0.047, 0.018, -0.118)
+    brow.rotation.z = side * -0.12
+    head.add(eye, brow)
+    return eye
+  })
+
   const satchel = part(new BoxGeometry(0.1, 0.22, 0.28), pale, hips, -0.33, 0.03, 0.02)
   satchel.rotation.z = -0.08
 
@@ -111,5 +122,8 @@ export function createStudent(press) {
     cape.rotation.x = 0
   }
 
-  return { root, pose, cycle: CYCLE }
+  // 1 is open, near 0 is a blink
+  const setEyes = (open) => eyes.forEach((e) => { e.scale.y = open })
+
+  return { root, head, pose, setEyes, cycle: CYCLE }
 }

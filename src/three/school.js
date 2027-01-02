@@ -143,7 +143,7 @@ export function createSchool(press) {
 }
 
 // Inside: a round hall with eight doors. Chapter I stands straight ahead.
-function createHall(press) {
+export function createHall(press) {
   const g = new Group()
   g.position.z = HALL_Z
   const wall = press.material(0.5, { side: DoubleSide })
