@@ -5,7 +5,7 @@ import { calculateHouse } from '../utils/scoring'
 import { recordSort } from '../utils/stats'
 
 export default function useQuiz() {
-  const [screen, setScreen] = useState('welcome') // welcome | quiz | sorting | result
+  const [screen, setScreen] = useState('welcome') // welcome | arrival | quiz | sorting | result
   const [currentQuestion, setCurrentQuestion] = useState(0)
   const [answers, setAnswers] = useState([])
   const [house, setHouse] = useState(null)
@@ -14,8 +14,12 @@ export default function useQuiz() {
     setAnswers([])
     setCurrentQuestion(0)
     setHouse(null)
-    setScreen('quiz')
+    // The opening film is all movement, so it is left out for reduced motion
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    setScreen(still ? 'quiz' : 'arrival')
   }, [])
+
+  const enterQuiz = useCallback(() => setScreen('quiz'), [])
 
   const answerQuestion = useCallback((answer) => {
     const newAnswers = [...answers, answer]
@@ -51,6 +55,7 @@ export default function useQuiz() {
     house: house ? houses[house] : null,
     houseKey: house,
     startQuiz,
+    enterQuiz,
     answerQuestion,
     showResult,
     restart,

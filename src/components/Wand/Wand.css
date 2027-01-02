@@ -1,0 +1,13 @@
+.wand {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.wand canvas { display: block; }
+
+/* The wand tip replaces the arrow, but only once the wand is on screen */
+@media (hover: hover) and (pointer: fine) {
+  .quiz.has-wand, .quiz.has-wand * { cursor: none; }
+}

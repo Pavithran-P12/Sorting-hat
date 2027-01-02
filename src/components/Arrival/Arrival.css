@@ -1,0 +1,56 @@
+.arrival {
+  position: relative;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--night);
+  color: var(--paper);
+}
+
+.arrival-film {
+  position: absolute;
+  inset: 0;
+}
+
+.arrival-film canvas { display: block; }
+
+/* Solid bars, as in a wide film frame */
+.arrival-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--s-5);
+  background: var(--night);
+}
+
+.arrival-bar-top {
+  top: 0;
+  height: 72px;
+  justify-content: flex-end;
+}
+
+.arrival-bar-bottom {
+  bottom: 0;
+  min-height: 112px;
+  justify-content: center;
+  text-align: center;
+}
+
+.arrival-caption {
+  font-style: italic;
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.arrival-skip {
+  min-height: 44px;
+  padding: 0 var(--s-4);
+  color: var(--paper);
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.arrival-skip:focus-visible { outline-color: var(--paper); }

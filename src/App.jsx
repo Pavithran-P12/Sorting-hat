@@ -1,6 +1,7 @@
 import { AnimatePresence } from 'motion/react'
 import useQuiz from './hooks/useQuiz'
 import Welcome from './components/Welcome'
+import Arrival from './components/Arrival/Arrival'
 import Quiz from './components/Quiz/Quiz'
 import SortingCeremony from './components/SortingHat/SortingCeremony'
 import HouseResult from './components/Result/HouseResult'
@@ -14,6 +15,7 @@ export default function App() {
     house,
     houseKey,
     startQuiz,
+    enterQuiz,
     answerQuestion,
     showResult,
     restart,
@@ -23,6 +25,7 @@ export default function App() {
     <div className="app">
       <AnimatePresence mode="wait">
         {screen === 'welcome' && <Welcome key="welcome" onStart={startQuiz} />}
+        {screen === 'arrival' && <Arrival key="arrival" onComplete={enterQuiz} />}
         {screen === 'quiz' && (
           <Quiz
             key="quiz"

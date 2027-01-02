@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { motion } from 'motion/react'
 import { playClick } from '../utils/sounds'
 import questions from '../data/questions.json'
@@ -12,6 +13,9 @@ const rise = (delay) => ({
 
 // The title card: a printed poster in black ink on cream paper
 export default function Welcome({ onStart }) {
+  // Fetch the opening film while the visitor reads the title card
+  useEffect(() => { import('../three/arrival').catch(() => {}) }, [])
+
   const handleStart = () => {
     playClick()
     onStart()
@@ -52,7 +56,7 @@ export default function Welcome({ onStart }) {
 
         <motion.div className="welcome-actions" {...rise(0.55)}>
           <button type="button" className="btn" onClick={handleStart}>Begin</button>
-          <span className="welcome-time">About two minutes</span>
+          <span className="welcome-time">About two minutes, with sound</span>
         </motion.div>
       </div>
       <Footer />
