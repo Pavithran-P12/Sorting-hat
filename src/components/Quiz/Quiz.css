@@ -86,6 +86,9 @@
 .answers li { border-bottom: 1px solid var(--c-rule); }
 
 .answer-btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   align-items: baseline;
   gap: var(--s-4);
@@ -113,9 +116,23 @@
 
 .answer-btn:active { background: color-mix(in srgb, var(--c-ink) 10%, transparent); }
 
-.answer-btn.is-chosen {
+.answer-btn.is-chosen { color: var(--c-paper); }
+
+/* A drop of ink that spreads from the wand tip until it fills the line */
+.answer-ink {
+  position: absolute;
+  z-index: -1;
+  width: 80rem;
+  height: 80rem;
+  margin: -40rem 0 0 -40rem;
+  border-radius: 50%;
   background: var(--c-ink);
-  color: var(--c-paper);
+  animation: ink-spread 420ms var(--ease-out) both;
+}
+
+@keyframes ink-spread {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
 }
 
 .answer-btn.is-chosen .answer-letter { color: var(--c-paper); }

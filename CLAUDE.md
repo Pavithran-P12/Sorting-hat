@@ -45,5 +45,14 @@ These apply to this repo and to any new JS/npm project scaffolded from it.
   chosen answer filling with ink, the seal being pressed.
 - Keep the art original (flat shapes): no film stills, logos, official crests
   or film fonts.
+- 3D (`src/three/`) prints in the same two inks: `createPress` in `ink.js`
+  shades with a stepped line screen, never with gradients or lights. Nothing
+  else should bring in lit or textured materials.
+- The opening film (`arrival.js`) shows Emberwick, an original school. Keep its
+  buildings, hall and student original. Shot times are in `SHOTS`, captions in
+  `Arrival.jsx`.
+- The wand layer never takes clicks. Answers stay real buttons, so touch,
+  keyboard and screen readers work, and the quiz still runs without WebGL.
+  With reduced motion the film is skipped.
 - Keep the SVG art static, and animate only `transform`, `opacity` and the
   iris `clip-path`. Avoid `transition: all` on elements Motion animates.

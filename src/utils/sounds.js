@@ -98,3 +98,41 @@ export function playRevealFanfare() {
   noise.start(now + 0.48)
   noise.stop(now + 1.6)
 }
+
+/** A burst of filtered noise, the base for steps, doors and the wand */
+function playNoise({ length, from, to, volume, attack = 0.005, type = 'lowpass' }) {
+  const ctx = getCtx()
+  const now = ctx.currentTime
+  const buffer = ctx.createBuffer(1, Math.ceil(ctx.sampleRate * length), ctx.sampleRate)
+  const data = buffer.getChannelData(0)
+  for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1
+  const source = ctx.createBufferSource()
+  const filter = ctx.createBiquadFilter()
+  const gain = ctx.createGain()
+  source.buffer = buffer
+  filter.type = type
+  filter.frequency.setValueAtTime(from, now)
+  filter.frequency.exponentialRampToValueAtTime(to, now + length)
+  gain.gain.setValueAtTime(0.0001, now)
+  gain.gain.exponentialRampToValueAtTime(volume, now + attack)
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + length)
+  source.connect(filter)
+  filter.connect(gain)
+  gain.connect(ctx.destination)
+  source.start(now)
+}
+
+/** One footstep. Indoors it rings a little longer. */
+export function playFootstep(indoors) {
+  playNoise({ length: indoors ? 0.26 : 0.12, from: 620, to: 120, volume: 0.16 })
+}
+
+/** A heavy door moving */
+export function playDoor() {
+  playNoise({ length: 2.2, from: 90, to: 240, volume: 0.3, attack: 0.5 })
+}
+
+/** The wand: a quick swish */
+export function playCast() {
+  playNoise({ length: 0.34, from: 700, to: 3800, volume: 0.13, attack: 0.12, type: 'bandpass' })
+}
